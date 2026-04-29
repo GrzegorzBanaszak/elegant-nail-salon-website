@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+
+<html lang="pl"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>LUMIÈRE NAILS - Studio Stylizacji Paznokci</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-container": "#5b3912",
+                      "on-surface-variant": "#50453b",
+                      "primary-container": "#d4a373",
+                      "inverse-on-surface": "#f6efeb",
+                      "surface-container-lowest": "#ffffff",
+                      "tertiary-container": "#d1a0aa",
+                      "on-tertiary": "#ffffff",
+                      "error": "#ba1a1a",
+                      "on-tertiary-fixed": "#30121a",
+                      "background": "#fff8f4",
+                      "primary-fixed-dim": "#f0bd8b",
+                      "on-secondary-fixed": "#360c17",
+                      "error-container": "#ffdad6",
+                      "surface-bright": "#fff8f4",
+                      "surface": "#fff8f4",
+                      "on-error-container": "#93000a",
+                      "inverse-primary": "#f0bd8b",
+                      "tertiary-fixed": "#ffd9df",
+                      "surface-container-low": "#f9f2ee",
+                      "outline": "#82756a",
+                      "surface-container-high": "#eee7e3",
+                      "surface-container": "#f3ede9",
+                      "on-error": "#ffffff",
+                      "on-secondary-container": "#7b444e",
+                      "surface-container-highest": "#e8e1dd",
+                      "on-secondary-fixed-variant": "#6b3741",
+                      "tertiary-fixed-dim": "#edb9c3",
+                      "on-tertiary-fixed-variant": "#613c45",
+                      "on-background": "#1e1b19",
+                      "on-secondary": "#ffffff",
+                      "on-surface": "#1e1b19",
+                      "surface-dim": "#dfd9d5",
+                      "secondary-fixed": "#ffd9de",
+                      "inverse-surface": "#33302d",
+                      "tertiary": "#7c535c",
+                      "secondary": "#874e58",
+                      "primary-fixed": "#ffdcbd",
+                      "surface-variant": "#e8e1dd",
+                      "outline-variant": "#d4c4b7",
+                      "on-tertiary-container": "#5a363e",
+                      "on-primary-fixed": "#2c1600",
+                      "secondary-fixed-dim": "#fcb3be",
+                      "on-primary": "#ffffff",
+                      "surface-tint": "#7d562d",
+                      "on-primary-fixed-variant": "#623f18",
+                      "secondary-container": "#ffb6c1",
+                      "primary": "#7d562d"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "container-max": "1280px",
+                      "section-padding": "80px",
+                      "gutter": "24px",
+                      "margin-mobile": "16px",
+                      "unit": "8px"
+              },
+              "fontFamily": {
+                      "h3": ["Noto Serif"],
+                      "label-caps": ["Plus Jakarta Sans"],
+                      "body-lg": ["Plus Jakarta Sans"],
+                      "body-md": ["Plus Jakarta Sans"],
+                      "h1": ["Noto Serif"],
+                      "h2": ["Noto Serif"]
+              },
+              "fontSize": {
+                      "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                      "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                      "h2": ["36px", {"lineHeight": "1.3", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .glow-shadow {
+            box-shadow: 0 10px 40px -10px rgba(212, 163, 115, 0.15);
+        }
+        .text-gradient {
+            background: linear-gradient(to right, #7d562d, #d4a373);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-mask {
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-white/90 dark:bg-stone-950/90 backdrop-blur-md border-b border-stone-100 dark:border-stone-800 shadow-[0_4px_20px_-5px_rgba(212,163,115,0.1)] transition-all duration-300 ease-out">
+<nav class="flex justify-between items-center px-8 py-5 max-w-7xl mx-auto">
+<a class="text-2xl font-serif italic tracking-widest text-amber-700 dark:text-amber-500" href="#">LUMIÈRE NAILS</a>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-stone-500 dark:text-stone-400 font-medium tracking-tight hover:text-amber-600 dark:hover:text-amber-300 transition-colors duration-300" href="#about">Services</a>
+<a class="text-stone-500 dark:text-stone-400 font-medium tracking-tight hover:text-amber-600 dark:hover:text-amber-300 transition-colors duration-300" href="#gallery">Gallery</a>
+<a class="text-stone-500 dark:text-stone-400 font-medium tracking-tight hover:text-amber-600 dark:hover:text-amber-300 transition-colors duration-300" href="#pricing">Pricing</a>
+<a class="text-stone-500 dark:text-stone-400 font-medium tracking-tight hover:text-amber-600 dark:hover:text-amber-300 transition-colors duration-300" href="#about-me">About</a>
+<a class="text-stone-500 dark:text-stone-400 font-medium tracking-tight hover:text-amber-600 dark:hover:text-amber-300 transition-colors duration-300" href="#contact">Contact</a>
+</div>
+<a class="bg-primary hover:bg-on-primary-fixed-variant text-white px-6 py-2.5 rounded-full font-label-caps transition-all duration-300 transform hover:scale-105 active:scale-95" href="#contact">Book Appointment</a>
+</nav>
+</header>
+<!-- Hero Section -->
+<section class="relative min-h-[870px] flex items-center pt-10 overflow-hidden">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="z-10">
+<span class="font-label-caps text-primary mb-4 block">ELEGANCJA W KAŻDYM DETALU</span>
+<h1 class="font-h1 text-h1 text-on-background mb-6 leading-tight">Piękne paznokcie, które podkreślają Twój styl</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">Odkryj rytuał pielęgnacji w sercu naszego atelier. Tworzymy małe dzieła sztuki, dbając o zdrowie i naturalne piękno Twoich dłoni.</p>
+<div class="flex flex-wrap gap-4 mb-12">
+<button class="bg-primary text-white px-8 py-4 rounded-xl font-label-caps hover:bg-on-primary-fixed-variant transition-all glow-shadow">Umów wizytę</button>
+<button class="border border-primary-container text-primary px-8 py-4 rounded-xl font-label-caps hover:bg-primary-container/10 transition-all">Zobacz realizacje</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-8 border-t border-outline-variant">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="verified">verified</span>
+<span class="text-sm font-semibold text-on-surface-variant">Sterylne narzędzia</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+<span class="text-sm font-semibold text-on-surface-variant">Indywidualne podejście</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary" data-icon="auto_awesome">auto_awesome</span>
+<span class="text-sm font-semibold text-on-surface-variant">Trwały efekt</span>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="absolute -top-20 -right-20 w-80 h-80 bg-secondary-container/30 rounded-full blur-3xl -z-10"></div>
+<div class="absolute -bottom-20 -left-20 w-80 h-80 bg-primary-container/20 rounded-full blur-3xl -z-10"></div>
+<img alt="Nail Art Design" class="rounded-3xl w-full h-[600px] object-cover glow-shadow border-8 border-white/50" data-alt="Close-up of elegant minimalist nude nail art on well-manicured hands resting on a silk beige fabric, soft editorial lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjMXHB8qlFsHOz_CS1eMyqlVuRSWGdMQpVSxrdqk_cW-3JsgEi7CQ2UmvWQOH5_gHEx_uASwhmPMZZvchCJ9N-xc-AvBVq7y6uLz_Ddoii4aD_W4J1caLYB_wMTJLGcsmQ24bNxAaAP5znb1pniYzFG-QlCwgTVwHTekKagVzjFpQYIRVc8N8aWzcJfx5SXcWhGFtyDPP7ALLvPeFFDpuHli9ghbPJ83Ujhy_2BpwPohfkFKats1N3Ib0c1RhrAC6zloCm83s0ouMW"/>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-24 bg-surface-container-low" id="about-me">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col lg:flex-row gap-20 items-center">
+<div class="w-full lg:w-1/2 relative">
+<div class="absolute inset-0 border-2 border-primary-container translate-x-4 translate-y-4 rounded-2xl -z-10"></div>
+<img alt="Salon Interior" class="rounded-2xl w-full aspect-square object-cover glow-shadow" data-alt="Chic and bright interior of a modern nail salon with marble tables, gold accents, and velvet chairs, luxurious atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBP-45NTl8D3aeAhxYvuMir6L14QIRhfjRz3e1HwuPVYUkKlMJyQIImHz0VyMBEpTzt0GMwX35uUwYMv67ZQayD-NrjKuKP93ZTLgYpsmjaglNgEYi2cP8_Epd8nuN8rYKeBlle8oZRdZqbogcN6aRMlv-5fRi9FTZoO7HI_QqtawiZxU4QIU-wxly1FTiJDSi5LcJTQp_zgYUDFhHKka8Jzc-DOtIj3-NkG7TAq3xrptSKgAI1STgnaBMBlPM7XGyiRW0i41X5fv9n"/>
+</div>
+<div class="w-full lg:w-1/2">
+<span class="font-label-caps text-secondary mb-4 block">O SALONIE</span>
+<h2 class="font-h2 text-h2 mb-8">Miejsce stworzone z pasji do perfekcji</h2>
+<p class="font-body-md text-on-surface-variant mb-6">
+                        Lumière Nails to nie tylko studio stylizacji, to przestrzeń, w której czas zwalnia, a Ty możesz oddać się chwili relaksu. Moja przygoda ze stylizacją paznokci zaczęła się 10 lat temu z chęci tworzenia czegoś pięknego i trwałego.
+                    </p>
+<p class="font-body-md text-on-surface-variant mb-10">
+                        Wierzę, że zadbane dłonie są wizytówką każdej kobiety. Dlatego w moim atelier korzystam wyłącznie z najwyższej jakości produktów oraz certyfikowanych metod sterylizacji medycznej.
+                    </p>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-white flex items-center justify-center text-primary glow-shadow">
+<span class="material-symbols-outlined" data-icon="history_edu">history_edu</span>
+</div>
+<div>
+<h4 class="font-bold text-on-background">Doświadczenie</h4>
+<p class="text-sm text-on-surface-variant">Setki zadowolonych klientek i tysiące wykonanych stylizacji.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-white flex items-center justify-center text-primary glow-shadow">
+<span class="material-symbols-outlined" data-icon="health_and_safety">health_and_safety</span>
+</div>
+<div>
+<h4 class="font-bold text-on-background">Bezpieczeństwo</h4>
+<p class="text-sm text-on-surface-variant">Autoklaw klasy medycznej i jednorazowe pakiety narzędzi.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-white flex items-center justify-center text-primary glow-shadow">
+<span class="material-symbols-outlined" data-icon="architecture">architecture</span>
+</div>
+<div>
+<h4 class="font-bold text-on-background">Precyzja</h4>
+<p class="text-sm text-on-surface-variant">Dbałość o każdy milimetr skórki i idealną linię światła.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section (Bento Style) -->
+<section class="py-24 bg-white" id="services">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<span class="font-label-caps text-primary mb-4 block">NASZE USŁUGI</span>
+<h2 class="font-h2 text-h2">Menu pielęgnacyjne</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Service 1 -->
+<div class="md:col-span-2 group relative overflow-hidden rounded-3xl h-[400px]">
+<img alt="Manicure Hybrydowy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close-up of a hand with fresh pink hybrid manicure, soft skin texture, minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPo4rSBSR2MZJ3mvybm65rD6uqwVXer2BttBXhwYaJpC_Zit_p5sLoJFca_GAOxpKvzdsYokQj_cPC3xrd6_3PpJbWlDCvUw6aYORdVFR3YbgiolK13ZzfX2hdAbJGfrtFJSTPoS6HF2R-ddLGYwtgPVA1_cyQsrovy7NIJOhG4v3pJDlcbzwz5qDIQJ_WC9SioKjLbMWmYU4aVenH87Fzi65M3Ix0RQt5uptzUGQ84G9pFz3rWfezmWLl88EELZvfX5fz9Q9JMK-l"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 text-white">
+<h3 class="font-h3 text-h3 mb-2">Manicure Hybrydowy</h3>
+<p class="mb-4 opacity-90 max-w-md">Klasyka w najlepszym wydaniu. Trwały kolor i piękny połysk do 3 tygodni.</p>
+<span class="inline-block bg-primary px-4 py-2 rounded-full font-label-caps">od 120 zł</span>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="group relative overflow-hidden rounded-3xl h-[400px]">
+<img alt="Manicure Żelowy" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Professional nail technician applying gel polish, precision detail, warm workspace lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChWJc3g_i8bO0cgMF3TuzNyzLO8K72EuXsqeuAVHuKcDFWfFTQzxpeXWJnhXFmIQHwZvPbk9ZGqZ0AomIEzPGJv14zCa0GKGONqK4Q2foOClVSDcuoTbheNHTUls5NAkysjo9GqsO9s-t2u-kTjJ8rkvtNDCgxWcxQGo07CdIueBp1zFSkw6iUk2ROayGECF7Pqc3gWw0qW6i7HOkoP4h7hGJ40zjBt3ueES1UlSxCFVH58wEPmdAhYwGxsNMAmQ4MiF6oq_54uIyn"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 text-white">
+<h3 class="font-h3 text-h3 mb-2">Manicure Żelowy</h3>
+<p class="mb-4 opacity-90">Wzmocnienie naturalnej płytki dla maksymalnej trwałości.</p>
+<span class="inline-block bg-primary px-4 py-2 rounded-full font-label-caps">od 150 zł</span>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="group relative overflow-hidden rounded-3xl h-[400px]">
+<img alt="Przedłużanie" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Stunning long almond shaped nails with subtle glitter, elegant hand pose" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApeIviGvfGf9dfJUH1wOH-B-s94GFJ6jJganFDwMv37ItvtvkFtuAKMNikl36IJNv5jrGin0X8LHFK1oI_5NSbKSZ_ZQ3UgsRXhG7xQAnGowelT-HNP2Q8HhKYP0xJcGRztKdq18b8731v55zQKXSw0oHO9R8zIh-MBkboUMw5TbnoJQGW6NCkfGW5Tc-XeGz_13TOTwUmS3f33hKnyjNF3Rf_HF1Oq7ZOFKiw9exbmuuv4Fby2o7WYjTkk12RxBR6tZ8z7T264ajJ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 text-white">
+<h3 class="font-h3 text-h3 mb-2">Przedłużanie</h3>
+<p class="mb-4 opacity-90">Wymarzona długość i idealny kształt na formie.</p>
+<span class="inline-block bg-primary px-4 py-2 rounded-full font-label-caps">od 180 zł</span>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="md:col-span-2 group relative overflow-hidden rounded-3xl h-[400px]">
+<img alt="SPA dla dłoni" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Spa treatment for hands with luxury oils and rose petals, calming aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMyJGulzvAhiO-9O6Hlyrckmqc_AbljWskyB2R4aJcQyNGyNKZW0X-UKQ97qpGhmtiFRFPr77EWcmvjQVhbPO7IvnFmgROMZtDd9tHfM_bbsnlnX6Vd4RE9liRgksPSM_ZfZzI_hvJZRfZJGnHjPcGjeGtdW70oBeNRgkj5gptMWQNz7Nt7s6AJ3UD-P91C7xaaVTLVaiaLbxSPdSEezCxn7M4hulxtr-yePHsa8Uvfu5IuornS7KvTcAOwm5ASC7bCst0TdadXOEl"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 text-white">
+<h3 class="font-h3 text-h3 mb-2">SPA dla dłoni</h3>
+<p class="mb-4 opacity-90 max-w-md">Odżywczy peeling, maska i relaksujący masaż dla Twojej skóry.</p>
+<span class="inline-block bg-primary px-4 py-2 rounded-full font-label-caps">od 80 zł</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-24 bg-surface-container-low overflow-hidden" id="gallery">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex justify-between items-end mb-12">
+<div>
+<span class="font-label-caps text-secondary mb-4 block">INSPIRACJE</span>
+<h2 class="font-h2 text-h2">Nasze realizacje</h2>
+</div>
+<div class="hidden md:flex gap-2">
+<button class="w-12 h-12 rounded-full border border-primary-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-primary-container flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+<img class="rounded-2xl h-80 w-full object-cover shadow-sm hover:scale-[1.02] transition-transform" data-alt="Soft lavender gel nails with glossy finish, professional photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0_N0fH_lmpompgj6bpHgt9mIFhBSH0zbuXMA4po1JNXVhMqxNMuILsSxCerplFDJBlwgaXftHrmdpKcl1M3UF8Vvx86aqrjqZVWS1xdqw7lkgQWQ2TC1-s-JMzqy1S7cUFMPbuWEedRK07yvxImQZSAVezZKHLvpEVRmyZ2HCJ0XoA8gBI7QQH_7NT6MEvDvbofYKp_bnIFaXVlrK-sQ-jN4w8rjVRNc7P0x415cffSagqLM4sidbSFFHwpg6AbzrpkzECEVive5g"/>
+<img class="rounded-2xl h-80 w-full object-cover shadow-sm translate-y-8 hover:scale-[1.02] transition-transform" data-alt="Classic red almond nails on a pearl background, high fashion style" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGG1Rnw7qllfDSqLOUfV3uoU5fjzbeA19D-cprlIml7aOGS0jbis3t9iCAka49L_L4jKlPuvFm6AV7RRCuMyAF4CHH9UpOPXU7ahXWuKwjJpFkq-UdAjTrLpyIaJDyjduxbDoCDD6oTupRc90-LRlQbcGe5ZHfjFgxUIXy4-yOb88X-xSf1Nc1KsfOYvFeimEqnkP3lSEYWetzCdDa56Lx3vJJo8HZmnAY-bHDe00bZdwG2oLG1MZB_cRAW4hMPQdjiKw68CTptuYD"/>
+<img class="rounded-2xl h-80 w-full object-cover shadow-sm hover:scale-[1.02] transition-transform" data-alt="Nude nails with subtle gold foil flakes, minimalist luxury" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7YJvjVEbIPrS68OAJ6lPpXNst-LyoopP54CVLYdzhPGJ0XlQSQhezb0zEh_fTNKX_eALXZ2UboDWIkO8j4UXXYYHFQAbKtl69Cyf8VpZGFPaGndq5TyQDTm3jAwbCcJUFXM61KLoQmdFmYxX1Xhc2E0ymroOt3iWkB_rPF442MPxepY9qkVkK7J_jPLLPtlrV4q7pe851FtpJIsjgTJ3CWnSK5mhDjBToBW1la2zpZ7nb4W-evB6tfOwT2RiO6pPCRqFul0yOYoUB"/>
+<img class="rounded-2xl h-80 w-full object-cover shadow-sm translate-y-8 hover:scale-[1.02] transition-transform" data-alt="Milky white manicure with dainty floral design, soft focus" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWgJI6PxhSZaOGZDtVoikT_oSdFeN3GbQVfmlrgKvjB4N65WSaYZdG2mB6t6fyoW2ElEMeH6JCMzuw9OiPhn8X2IFedP4-2gCljZqZu8MqRKAKxAo1DYUGThiYq8hSgkHH7Ove49Ppthly2YP9KbS-6Ci1RDvoZEtOwRg9w6QwW9RYKMjytmpVjnh_Rm4mYzCZnVy9jCA-Czj5v8FOE-XwkYqk5DIN5JtDroBkqbsl-fACNf1RcfVOM6mzn4hjee3VxOG-_P7De-BI"/>
+</div>
+</div>
+</section>
+<!-- Pricing Section -->
+<section class="py-24 bg-white" id="pricing">
+<div class="max-w-3xl mx-auto px-8">
+<div class="text-center mb-16">
+<span class="font-label-caps text-primary mb-4 block">TRANSPARENTNOŚĆ</span>
+<h2 class="font-h2 text-h2">Cennik usług</h2>
+</div>
+<div class="space-y-6">
+<div class="flex items-center justify-between border-b border-stone-100 pb-4">
+<div>
+<h4 class="font-bold text-on-background">Manicure Klasyczny</h4>
+<p class="text-xs text-on-surface-variant italic">Kształt, skórki, odżywka</p>
+</div>
+<span class="font-label-caps text-primary">80 zł</span>
+</div>
+<div class="flex items-center justify-between border-b border-stone-100 pb-4">
+<div>
+<h4 class="font-bold text-on-background">Manicure Hybrydowy</h4>
+<p class="text-xs text-on-surface-variant italic">Kolor pod skórki, wysoki połysk</p>
+</div>
+<span class="font-label-caps text-primary">120 zł</span>
+</div>
+<div class="flex items-center justify-between border-b border-stone-100 pb-4">
+<div>
+<h4 class="font-bold text-on-background">Uzupełnienie Żelowe</h4>
+<p class="text-xs text-on-surface-variant italic">Do 3 tygodni odrostu</p>
+</div>
+<span class="font-label-caps text-primary">140 zł</span>
+</div>
+<div class="flex items-center justify-between border-b border-stone-100 pb-4">
+<div>
+<h4 class="font-bold text-on-background">Przedłużanie Żelowe</h4>
+<p class="text-xs text-on-surface-variant italic">Długość do 3 na formie</p>
+</div>
+<span class="font-label-caps text-primary">180 zł</span>
+</div>
+<div class="flex items-center justify-between border-b border-stone-100 pb-4">
+<div>
+<h4 class="font-bold text-on-background">Zdobienia (1 paznokieć)</h4>
+<p class="text-xs text-on-surface-variant italic">French, ombre, ręczne malowanie</p>
+</div>
+<span class="font-label-caps text-primary">od 5 zł</span>
+</div>
+<div class="flex items-center justify-between border-b border-stone-100 pb-4">
+<div>
+<h4 class="font-bold text-on-background">Zdjęcie stylizacji z innego salonu</h4>
+<p class="text-xs text-on-surface-variant italic">Bezpieczne usunięcie frezarką</p>
+</div>
+<span class="font-label-caps text-primary">30 zł</span>
+</div>
+</div>
+<div class="mt-12 p-8 bg-surface-container-low rounded-2xl border border-outline-variant text-center">
+<p class="text-sm italic text-on-surface-variant mb-4">Wszystkie usługi wykonywane są przy użyciu sterylnych narzędzi z autoklawu.</p>
+<a class="text-primary font-bold hover:underline" href="#contact">Zarezerwuj termin teraz</a>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<span class="font-label-caps text-secondary mb-4 block">WASZE GŁOSY</span>
+<h2 class="font-h2 text-h2">Opinie klientek</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-white p-8 rounded-3xl glow-shadow border border-stone-50">
+<div class="flex text-amber-500 mb-4">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic mb-6">"Najlepszy manicure hybrydowy jaki miałam! Paznokcie trzymają się idealnie ponad 3 tygodnie, a atmosfera w salonie jest po prostu cudowna."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container"></div>
+<span class="font-bold text-on-background">Katarzyna W.</span>
+</div>
+</div>
+<div class="bg-white p-8 rounded-3xl glow-shadow border border-stone-50">
+<div class="flex text-amber-500 mb-4">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic mb-6">"Pani stylistka to prawdziwa artystka. Zdobienia ręczne są niesamowicie precyzyjne. Bardzo polecam za profesjonalizm i sterylność."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-container"></div>
+<span class="font-bold text-on-background">Anna M.</span>
+</div>
+</div>
+<div class="bg-white p-8 rounded-3xl glow-shadow border border-stone-50">
+<div class="flex text-amber-500 mb-4">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface-variant italic mb-6">"Miejsce, w którym można się zrelaksować. Piękny wystrój, pyszna kawa i idealnie wykonane przedłużanie żelowe. Mój stały punkt w kalendarzu."</p>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-tertiary-container"></div>
+<span class="font-bold text-on-background">Magdalena K.</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 bg-surface-container-high" id="contact">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div>
+<span class="font-label-caps text-primary mb-4 block">KONTAKT</span>
+<h2 class="font-h2 text-h2 mb-8">Umów się na wizytę</h2>
+<p class="text-on-surface-variant mb-12 max-w-md">Masz pytania lub chcesz zarezerwować termin? Napisz do mnie lub zadzwoń. Czekam na Ciebie w moim atelier.</p>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+<div>
+<p class="font-bold">Adres</p>
+<p class="text-on-surface-variant">ul. Piękna 12/4, 00-001 Warszawa</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="phone">phone</span>
+<div>
+<p class="font-bold">Telefon</p>
+<p class="text-on-surface-variant">+48 500 600 700</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-primary" data-icon="schedule">schedule</span>
+<div>
+<p class="font-bold">Godziny otwarcia</p>
+<p class="text-on-surface-variant">Pn - Pt: 09:00 - 20:00<br/>Sobota: 10:00 - 15:00</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white p-10 rounded-3xl glow-shadow">
+<form class="space-y-6">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div>
+<label class="font-label-caps text-xs mb-2 block text-on-surface-variant">IMIĘ</label>
+<input class="w-full bg-surface-container-low border-outline-variant rounded-xl focus:ring-primary focus:border-primary px-4 py-3" placeholder="Twoje imię" type="text"/>
+</div>
+<div>
+<label class="font-label-caps text-xs mb-2 block text-on-surface-variant">TELEFON</label>
+<input class="w-full bg-surface-container-low border-outline-variant rounded-xl focus:ring-primary focus:border-primary px-4 py-3" placeholder="+48 000 000 000" type="tel"/>
+</div>
+</div>
+<div>
+<label class="font-label-caps text-xs mb-2 block text-on-surface-variant">WIADOMOŚĆ</label>
+<textarea class="w-full bg-surface-container-low border-outline-variant rounded-xl focus:ring-primary focus:border-primary px-4 py-3" placeholder="W czym mogę Ci pomóc?" rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-white py-4 rounded-xl font-label-caps hover:bg-on-primary-fixed-variant transition-all glow-shadow" type="submit">WYŚLIJ WIADOMOŚĆ</button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-stone-50 dark:bg-stone-900 w-full py-12 border-t border-stone-200 dark:border-stone-800">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-12 opacity-90 hover:opacity-100 transition-opacity">
+<div class="text-center md:text-left max-w-sm">
+<span class="font-serif italic text-xl text-stone-800 dark:text-stone-100 mb-4 block">LUMIÈRE NAILS</span>
+<p class="font-serif text-stone-600 dark:text-stone-400 text-sm">
+                    Twoje atelier piękna. Profesjonalna stylizacja paznokci i chwila relaksu, na którą zasługujesz każdego dnia.
+                </p>
+</div>
+<div class="flex gap-6">
+<a class="w-10 h-10 rounded-full border border-stone-200 flex items-center justify-center hover:text-amber-600 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="photo_camera">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-stone-200 flex items-center justify-center hover:text-amber-600 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="facebook">social_leaderboard</span>
+</a>
+</div>
+<div class="flex flex-col md:flex-row gap-6 items-center">
+<div class="flex gap-6">
+<a class="font-serif text-stone-500 dark:text-stone-500 text-sm hover:text-amber-600 underline decoration-stone-200" href="#">Privacy Policy</a>
+<a class="font-serif text-stone-500 dark:text-stone-500 text-sm hover:text-amber-600 underline decoration-stone-200" href="#">Terms of Service</a>
+</div>
+<p class="font-serif text-stone-600 dark:text-stone-400 text-sm">© 2024 Lumière Nail Atelier. All rights reserved.</p>
+</div>
+</div>
+</footer>
+</body></html>
